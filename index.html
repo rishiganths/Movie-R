@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover popular movies and find your next movie night pick.">
+  <title>CineVerse | Discover Movies</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home">CINE<span>VERSE</span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#trending">Trending</a>
+      <a href="#collections">Collections</a>
+    </nav>
+    <label class="search-wrap">
+      <span aria-hidden="true">⌕</span>
+      <input id="searchInput" type="search" placeholder="Search movies..." aria-label="Search movies">
+    </label>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">YOUR NEXT MOVIE NIGHT STARTS HERE</p>
+        <h1>FIND YOUR<br><span>STORY.</span></h1>
+        <p class="hero-copy">Explore unforgettable adventures, thrilling mysteries and timeless favourites.</p>
+        <a class="primary-btn" href="#trending">EXPLORE MOVIES <span>→</span></a>
+      </div>
+      <div class="hero-note">MOVIES THAT MOVE YOU</div>
+    </section>
+
+    <section class="section" id="trending">
+      <div class="section-heading">
+        <div><p class="eyebrow">WHAT'S POPULAR</p><h2>Trending Now</h2></div>
+        <span class="section-count" id="resultCount">06 FILMS</span>
+      </div>
+      <div class="filters" aria-label="Filter movies by genre">
+        <button class="filter active" data-genre="All">All</button>
+        <button class="filter" data-genre="Action">Action</button>
+        <button class="filter" data-genre="Sci-Fi">Sci-Fi</button>
+        <button class="filter" data-genre="Drama">Drama</button>
+        <button class="filter" data-genre="Adventure">Adventure</button>
+      </div>
+      <div class="movie-grid" id="movieGrid">
+        <article class="movie-card" data-title="Dune Part Two" data-genre="Sci-Fi">
+          <div class="poster-wrap">
+            <img src="https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg" alt="Dune: Part Two poster">
+            <span class="rating">★ 8.5</span>
+          </div>
+          <div class="movie-info"><div><h3>Dune: Part Two</h3><p>Sci-Fi · 2024</p></div><button class="trailer-btn" data-trailer="https://www.youtube.com/results?search_query=Dune+Part+Two+official+trailer" aria-label="Find Dune Part Two trailer">▶</button></div>
+        </article>
+        <article class="movie-card" data-title="Spider-Man Across the Spider-Verse" data-genre="Action">
+          <div class="poster-wrap">
+            <img src="https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xjld8eL.jpg" alt="Spider-Man: Across the Spider-Verse poster">
+            <span class="rating">★ 8.6</span>
+          </div>
+          <div class="movie-info"><div><h3>Spider-Man: Across the Spider-Verse</h3><p>Action · 2023</p></div><button class="trailer-btn" data-trailer="https://www.youtube.com/results?search_query=Spider-Man+Across+the+Spider-Verse+official+trailer" aria-label="Find Spider-Man trailer">▶</button></div>
+        </article>
+        <article class="movie-card" data-title="Oppenheimer" data-genre="Drama">
+          <div class="poster-wrap">
+            <img src="https://image.tmdb.org/t/p/w500/ptpr0kGAckfQkJeJIt8st5dglvd.jpg" alt="Oppenheimer poster">
+            <span class="rating">★ 8.3</span>
+          </div>
+          <div class="movie-info"><div><h3>Oppenheimer</h3><p>Drama · 2023</p></div><button class="trailer-btn" data-trailer="https://www.youtube.com/results?search_query=Oppenheimer+official+trailer" aria-label="Find Oppenheimer trailer">▶</button></div>
+        </article>
+        <article class="movie-card" data-title="The Batman" data-genre="Action">
+          <div class="poster-wrap">
+            <img src="https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg" alt="The Batman poster">
+            <span class="rating">★ 7.8</span>
+          </div>
+          <div class="movie-info"><div><h3>The Batman</h3><p>Action · 2022</p></div><button class="trailer-btn" data-trailer="https://www.youtube.com/results?search_query=The+Batman+2022+official+trailer" aria-label="Find The Batman trailer">▶</button></div>
+        </article>
+        <article class="movie-card" data-title="Interstellar" data-genre="Sci-Fi">
+          <div class="poster-wrap">
+            <img src="https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6M0xlNBvIx.jpg" alt="Interstellar poster">
+            <span class="rating">★ 8.7</span>
+          </div>
+          <div class="movie-info"><div><h3>Interstellar</h3><p>Sci-Fi · 2014</p></div><button class="trailer-btn" data-trailer="https://www.youtube.com/results?search_query=Interstellar+official+trailer" aria-label="Find Interstellar trailer">▶</button></div>
+        </article>
+        <article class="movie-card" data-title="The Lord of the Rings The Fellowship of the Ring" data-genre="Adventure">
+          <div class="poster-wrap">
+            <img src="https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg" alt="The Lord of the Rings: The Fellowship of the Ring poster">
+            <span class="rating">★ 8.8</span>
+          </div>
+          <div class="movie-info"><div><h3>The Fellowship of the Ring</h3><p>Adventure · 2001</p></div><button class="trailer-btn" data-trailer="https://www.youtube.com/results?search_query=Lord+of+the+Rings+Fellowship+official+trailer" aria-label="Find Lord of the Rings trailer">▶</button></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No movies found. Try another title or genre.</p>
+    </section>
+
+    <section class="collection" id="collections">
+      <div><p class="eyebrow">CURATED FOR YOU</p><h2>Every genre.<br>One destination.</h2></div>
+      <p>From edge-of-your-seat action to journeys across the stars, your next favourite film is waiting to be discovered.</p>
+      <a href="#trending" class="text-link">BROWSE THE COLLECTION ↗</a>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home">CINE<span>VERSE</span></a><p>Discover stories worth watching. <span>© 2026 CineVerse</span></p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
